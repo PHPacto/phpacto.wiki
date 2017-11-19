@@ -1,4 +1,3 @@
-# Write your first Pact contract
 As a starting point you can see the [examples](https://github.com/bigfoot90/phpacto/blob/master/examples) directory
 
 ## Existing client/server applications
