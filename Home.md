@@ -4,7 +4,7 @@
 
 [Server mock](https://github.com/bigfoot90/phpacto/wiki/Server-Mock)
 
-[Matching rules](https://github.com/bigfoot90/phpacto/blob/master/docs/matching_rules.md)
+[Matching rules](https://github.com/bigfoot90/phpacto/wiki/Matching-rules)
 
 [Validating contracts](https://github.com/bigfoot90/phpacto/wiki/Validating-contracts)
 
